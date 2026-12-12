@@ -27,6 +27,10 @@
 ​
 📜**Lisans**
  ​
+
+
 Copyright (c) 2026 Betige Bu proje GNU GPL v3.0 lisansı ile lisanslanmıştır. 
 ​
+
+
 Geliştirmeye ve yeni kelimeler eklemeye devam edeceğim.
