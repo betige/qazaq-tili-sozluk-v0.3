@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kazakça Sözlük</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #B8DBE1;
+            text-align: center;
+        }
+        }
+        h1 {
+            color: #FEC124;
+            margin-bottom: 20px;
+        }
+    <style>
+        body {
+            background: linear-gradient(135deg, #FEC124 0%, #FEC124 100%);
+            color: #FEC124; 
+            font-family: Sans-serif; 
+            text-align: center; 
+            padding-top: 50px; 
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Kazakça Sözlük</h1>
+    <p>Aratmak istediğiniz kelimeyi girin:</p>
+    <input type="text" id="kelimeInput">
+    🇰🇿 Kazakça Sözlüğe Hoş Geldiniz! 🇹🇷
+📌 Küçük bir ipucu: Kazakçada sıklıkla ç-ş,d-t,y-j,b-m değişimi görülür.
+Arama yaparken bu denklikleri göz önünde bulundurabilirsiniz!
+    <button onclick="sozlukteAra()">Ara</button>
+
+    <div id="sonuc" style="margin-top: 20px; font-size: 20px; font-weight: bold;"></div>
+
+    <script>
+        const sozluk = {
+                 "ağabey": "Аға (ağa)",
+    "anne": "Ана (ana) ",
+    "ağaç": "Ағаш (ağaş)\n💡 Burada ç-ş değişimi vardır" ,
+    "avuç içi": "Алақан (alakqan)\n 💡Türkçede kalın k(gırtlaktan çıkan k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+    "ay" : "Ай (ay)",
+    "ayna" :"Айна (ayna)",
+    "ayak" : "Аяқ (ayaq)\n 💡Türkçede kalın k(gırtlaktan çıkan k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+    "ayakkabı" : "Aяқкиім (ayaqkiim)\n 💡Türkçede kalın k(gırtlaktan çıkan k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+    "abla" : "Aпа (apa)",
+    "ağız" : "Ауыз (awız)",
+    "altın" : "Алтын(altın)",  
+    "anaokulu"  : "балабақшыа(balabaqşa)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir" ,
+    "ağ" : "желі ",
+    "ambulans": "жедел жәрдәм автомобілі(jedel järdem avtomobli)\n 💡burada j-y değişimi vardır",
+     "akümülatör" : "аккумулятор,жинағыш(akkumulyator,jınagış)",
+     "akü" : "аккумулятор,жинағыш(akkumulator,jınagış)",
+     "albüm" : "альбом(albom)",
+     "arkadaş" : "дос(dos)",
+     "avcı" :"аңшы(añşı)",
+     "açgözlülük" : "ашкөздік,ашқарақтық(aşközdik,aşqaraqtıq)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir,\n💡 Burada ç-ş değişimi vardır.Aynı zaman da k-g değişimi de vardır(köz-göz)", 
+     "açlık" :"аштық(aştıq)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir,\n💡 Burada ç-ş değişimi vardır", 
+     "acımasız" :"рақымсыз(raqımsız)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir.", 
+     "ağırbaşlılık": "салмақтылық(salmaqtılıq)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir" ,
+     "arter":"қызылтамыр(kızıltamır)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+     "atardamar" :"қызылтамыр(kızıltamır)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir", 
+     "alın": "маңдай(mañday)",  
+     "arkeolog" :"археолог(arheolog)",
+     "avukat" : "қорғаушы(qorğauwşı)\n 💡Türkçede kalın k(gırtlaktan çıkan k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+     "ayçiçek yağı":"күнбағыз майы(künbağıs mayı)",
+     "arı":"ара(ara)", 
+     "ağustos":"тамыз(tamız)",
+     "aralık" :"желтоқсан(jeltoqsan)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+     "ayçiçeği":"күнбағыз(künbağıs)",
+     "alıç":"долана(dolana)",
+     "akçaağaç":"үйеңкі(üyeñki)",
+     "ardıç":"арша(arşa)",
+     "balık" :"Балық (balıq)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir", 
+    "bakmak" :"Бақыла (baqıla)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir" ,
+    "bel" :"Бел (bel/orta kısım)",
+    "birlik" :"Бірлік (birlik)",
+    "boya" :"Бояу (boyaw)",
+    "buhar" :"Бұхар (buhar)",
+    "baba" : "Әке(äke)",
+    "bilek" : "Білек (bilek)",
+    "bozkır" : "Боздала (bozdala)",
+    "bayrak" : "Байрақ (bayraq)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+    "battaniye" :"көрпе(körpe)",
+    "bahçe" : "Бақша(baqşa)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir.\n💡 Burada ç-ş değişimi vardır",
+    "balta" : "Балта(balta)",
+  "biyografi" : "Өмірмбаян(ömirbayan)",
+  "balerin" :"балерина(balerina)", 
+  "berber" :"шаштараз(şaştaraz)",
+   "balıkçı":"балықшы(balıqşı)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir,\n💡 Burada ç-ş değişimi vardır.", 
+   "bilezik" : "білезік(bilezik) ",
+   "bahçıvan" : "бағбан(bağban)",
+     "bal": "бал(bal)",
+     " biber":"бұрыш(burış)",
+     "bira":"сыра(sıra)",
+    "bizon" :"бізон(bizon)",
+    "bufalo": "буйбол(buwybol)",
+  "balina":"кит(kit)",
+  "bisküvi":"печенье(peçene)",
+ "bozkır":"дала(dala)",
+ "bataklık":"батпақ(batpaq)\n 💡Türkçede kalın k(gırtlaktan çıkan, k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+ "bahar":"бұлақ(bulaq)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+ "buz":"мүз(muz)\n💡 Burada b-m değişimi vardır",
+ "bulut":"бұлт(bult)",
+  "bej":"сарғыш-сұр(sarğış-sur)",
+  "bordo":"күрең қызыл(kureñ qızıl)\n 💡Türkçede kalın k(gırtlaktan çıkan,  k)harfi aslında yoktur.Sadece ağızlarda vardır ama kalın k sesini karşılayacak başka bir harf olmadığı için q harfiyle gösterilir",
+  "ben":"мен(men)\n💡 Burada b-m değişimi vardır",
+  "biz":"біз(biz)",
+        };
+
+        function sozlukteAra() {
+            var kelime = document.getElementById("kelimeInput").value.toLowerCase().trim();
+
+            if (sozluk[kelime] !== undefined) {
+                document.getElementById("sonuc").innerHTML = "Karşılığı: " + sozluk[kelime];
+            } else {
+                document.getElementById("sonuc").innerHTML = "Arattığınız kelime mevcut değil";
+            }
+        }
+    </script>
+
+</body>
+</html>
