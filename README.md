@@ -25,7 +25,7 @@
 •bitkiler/doğa
 ​ 
 
-**•Kullanım Türü:**Telefon ya da bilgisayar üzerinden tarayıcıyla girerek rahatlıkla kullanabilirsiniz. 
+**Kullanım Türü:**Telefon ya da bilgisayar üzerinden tarayıcıyla girerek rahatlıkla kullanabilirsiniz. 
 ​
 
 📜**Lisans**
