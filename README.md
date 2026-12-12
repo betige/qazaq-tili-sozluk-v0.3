@@ -24,6 +24,7 @@
 •araçlar(motorlu araçlar)
 •bitkiler/doğa
 ​ 
+
 **•Kullanım Türü:**Telefon ya da bilgisayar üzerinden tarayıcıyla girerek rahatlıkla kullanabilirsiniz. 
 ​
 
