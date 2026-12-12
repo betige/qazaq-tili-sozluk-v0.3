@@ -5,15 +5,15 @@
 ​
 ​Merhaba, ben Betige.Çağdaş Türk Lehçeleri ve Edebiyatı öğrencisiyim.Türk lehçelerinin yeni yeni dünyaya açılmasından ötürü maalesef kaynak eksiğimiz çok fazla oluyor.Ben de bu kaynak eksikliğini kapatmak;hem ÇTLE okuyan hem de dil öğrenmeye meraklı insanlar için faydalı bir araç sunmak adına bu projeyi geliştirmeye karar verdim.
 
-##Proje Hakkında
+**Proje Hakkında**
 
-##YENİLİKLER
+**YENİLİKLER**
 
 **•Bazı kelimeler düzeltildi
 
 **•Zenginleştirilmiş Arama:** Bu sürümle birikte gelen +50 kelime ile birlikte daha kapsamlı arama yapabilirsiniz.Toplam kelime sayısı : 71!
 
-##Kelime kategorileri
+**Kelime kategorileri**
 
 •hayvanlar
 •meslekler
