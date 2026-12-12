@@ -9,7 +9,7 @@
 
 **YENİLİKLER**
 
-**•Bazı kelimeler düzeltildi
+**•Bazı kelimeler düzeltildi**
 
 **•Zenginleştirilmiş Arama:** Bu sürümle birikte gelen +50 kelime ile birlikte daha kapsamlı arama yapabilirsiniz.Toplam kelime sayısı : 71!
 
