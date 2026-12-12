@@ -1,6 +1,6 @@
 # 🇰🇿qazaq-tili-sozluk-v0.3
 
-🇰🇿qazaq-tili-sozluk-v0.3
+
 
 ​
 ​Merhaba, ben Betige.Çağdaş Türk Lehçeleri ve Edebiyatı öğrencisiyim.Türk lehçelerinin yeni yeni dünyaya açılmasından ötürü maalesef kaynak eksiğimiz çok fazla oluyor.Ben de bu kaynak eksikliğini kapatmak;hem ÇTLE okuyan hem de dil öğrenmeye meraklı insanlar için faydalı bir araç sunmak adına bu projeyi geliştirmeye karar verdim.
